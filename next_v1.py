@@ -87,8 +87,8 @@ if __name__ == "__main__":
 RUN: 
 
 REDOVA: 4662
-V1_KOLONSKA_IMPUTACIJA_SIROVO: 4.763 9.286 14.447 19.270 24.819 30.226 35.444
-V1_REKONSTRUISANI_RED_4663: (5, 9, 14, 19, 25, 30, 35)
+V1_KOLONSKA_IMPUTACIJA_SIROVO: 4.763 x 14.447 y 24.819 z 35.444
+V1_REKONSTRUISANI_RED_4663: (5, x, 14, y, 25, z, 35)
 """
 
 
@@ -101,7 +101,3 @@ istorije i vremenskih zaostataka. Završna projekcija obezbeđuje strogo rastuć
 sedam različitih celih brojeva 1..39. Ovo je bazna imputacija: koristi stabilnost
 pozicije kolone, ali ne koristi međuzavisnost brojeva unutar iste kombinacije.
 """
-
-
-
-# https://medium.com/@okanyenigun/before-you-fill-the-gaps-the-hidden-geometry-of-missing-data-adfedccd6848
